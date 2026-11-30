@@ -32,7 +32,11 @@ val generateAppVersion by tasks.registering {
 kotlin {
     android {
         namespace = "app.tuneroam.radio.shared"
-        compileSdk = 37
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 2
+            }
+        }
         minSdk = 26
         compilerOptions {
             jvmTarget.set(JvmTarget.JVM_17)
