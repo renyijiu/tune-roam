@@ -123,7 +123,7 @@ scripts/             随包电台快照的生成脚本
 
 ## 构建和运行
 
-需要 JDK 21 和 Android SDK（compileSdk 37）。设置 `ANDROID_HOME`，或在项目根写 `local.properties`：
+需要 JDK 21 和 Android SDK（compileSdk 37.2）。设置 `ANDROID_HOME`，或在项目根写 `local.properties`：
 
 ```
 sdk.dir=/path/to/android-sdk
