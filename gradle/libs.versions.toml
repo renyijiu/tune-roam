@@ -1,7 +1,7 @@
 [versions]
 agp = "9.5.3"
 kotlin = "2.4.21"
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 media3 = "1.8.1"
 ktor = "3.6.2"
 serialization = "1.13.0"
